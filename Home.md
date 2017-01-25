@@ -1,6 +1,6 @@
 ****Welcome to the Push2Beat wiki!
 
-![](https://postimg.org/image/hls0eo5z7/)
+[![push@3x.png](https://s29.postimg.org/3s3npmddz/push_3x.png)](https://postimg.org/image/hls0eo5z7/)
 
 # Overview
 Push2Beat is the largest HIIT(High Intensity interval training) app on the market for cycling. The ultimate experience in Music vs Excercise.The three common features of this app are:
