@@ -9,8 +9,8 @@ ROOT (our App should work without it, but for Alpha-testing root is preferred)
 Time and patience (since we're still in Alpha stage)
 Due to use of Intel XMM based modems and ServiceMode items, ideal devices are:
 
-**********************LG Nexus 5**********************
-**********************Samsung s5**********************
-**********************Samsung S6**********************
-**********************Nexus 6**********************
+* LG Nexus 5
+* Samsung s5
+* Samsung S6
+* Nexus 6
 
